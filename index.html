@@ -76,7 +76,7 @@ navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLin
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const f=e.currentTarget;const data=new FormData(f);const subject=encodeURIComponent('Project inquiry — TALUX SOLUTION');const body=encodeURIComponent('Name: '+data.get('name')+'\nEmail: '+data.get('email')+'\nService: '+data.get('service')+'\n\nProject details:\n'+data.get('message'));document.getElementById('formStatus').textContent='Your email draft is ready. Please review and send it from your email app.';window.location.href='mailto:hello@taluxsolution.com?subject='+subject+'&body='+body});
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const f=e.currentTarget;const data=new FormData(f);const subject=encodeURIComponent('Project inquiry — TALUX SOLUTION');const body=encodeURIComponent('Name: '+data.get('name')+'\nEmail: '+data.get('email')+'\nService: '+data.get('service')+'\n\nProject details:\n'+data.get('message'));document.getElementById('formStatus').textContent='Your email draft is ready. Please review and send it from your email app.';window.location.href='mailto:joshuaemmy91@gmail.com?subject='+subject+'&body='+body});
 </script>
 </body>
 </html>
